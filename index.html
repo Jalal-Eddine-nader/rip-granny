@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Rip Granny</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+    <div id="ui-layer">
+      <div id="live-hud" class="hidden">
+        <div class="hud-item left">
+          <img src="./src/assets/hookah2.PNG" class="hud-icon-img" alt="Hookah">
+          <span class="hud-x">×</span>
+          <span id="hud-hookahs">0</span>
+        </div>
+        <div class="hud-item right">
+          <span id="hud-score">0</span>
+        </div>
+      </div>
+
+      <div id="start-screen" class="glass-panel active">
+        <h1>RIP GRANNY</h1>
+        <p>Tap to Fly</p>
+        <div class="tutorial-hand">👆</div>
+      </div>
+
+      <div id="game-over-screen" class="glass-panel hidden">
+        <h2>GAME OVER</h2>
+
+        <div class="stats-grid">
+          <!-- Score Column -->
+          <div class="stat-box">
+            <div class="stat-label">SCORE</div>
+            <div class="stat-value" id="final-score">0</div>
+            <div class="stat-best">BEST: <span id="best-score">0</span></div>
+          </div>
+
+          <!-- Divider -->
+          <div class="stat-divider"></div>
+
+          <!-- Hookahs Column -->
+          <div class="stat-box">
+            <div class="stat-label">HOOKAHS</div>
+            <div class="stat-value" id="final-hookahs">0</div>
+            <div class="stat-best">BEST: <span id="best-hookahs">0</span></div>
+          </div>
+        </div>
+
+        <button id="restart-btn" class="glow-button">TRY AGAIN</button>
+      </div>
+
+      <div id="loading-screen" class="glass-panel active">
+        <h1>LOADING</h1>
+        <div class="spinner"></div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
